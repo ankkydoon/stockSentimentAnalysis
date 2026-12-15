@@ -1,628 +1,601 @@
 {
-  "run_date": "2026-12-12",
+  "run_date": "2026-12-15",
   "signals": [
     {
-      "id": "c4eda0d420dcbccb4b968e7611e8f5bc8e12cad023ad88262aaa8cefa7cb0b56",
+      "id": "87992037db6aeabcea68f0a2280a512fa8a0d50fadfd646f65f74d867fbb7d55",
+      "ticker": "NVDA",
+      "direction": "neutral",
+      "confidence": 0.129,
+      "score": -0.139,
+      "sentiment_component": 0.0,
+      "event_component": 0.0,
+      "price_component": -0.147,
+      "evidence_ids": [
+        "35caf63a71f59965f05d098ddeb2ac7bab6521dec8b6b1d3b5be6478aefbf83d",
+        "33555a23fa0305cdeefa2eb52d8369da046c03128cfbdb3f074ec2b1f80f2bc3",
+        "a0b0c482bcae211d6c9cfc88e57d37eb4ad7bcb14b47859df450d252e38b0908",
+        "4a64cb80840c03629f0257acdcc6c70ffcc34b2c67c4539b2addaa997c7273ca",
+        "fcbfeaf647b7f674e7a6754d282f22f4a59a909825caa02093587e40fcc186a3",
+        "769ddf17f45521c20edc2e5357032335d5fa4147ce33ea0030eec6bc4b1bff0a",
+        "9d5db8213617b4341f04dec3a2b659b59c3e2a67a36f8864700276f7da04c848"
+      ],
+      "generated_at": "2026-12-15 09:56:44.225359+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "9e97e8a3fa3750ddcf3dfc0f2b97e3ad9f425b8d217ce93a79db8af250501fcc",
       "ticker": "PFG",
       "direction": "bearish",
-      "confidence": 0.018,
+      "confidence": 0.399,
       "score": -1.0,
       "sentiment_component": 0.0,
       "event_component": 0.0,
       "price_component": -1.0,
       "evidence_ids": [
-        "7c1221f77f4bf0dc6df317eaa690fee559a59f38b3d7d1b20dab430c8b93e2ae"
+        "4f2428dc605b492283f7fc349799ef5c2fabeb4783aa87e65ff78f2ba17bc241",
+        "709d541c91f8c26e2d2c114c25c688d068a717e5585d42a4bd173fe3d555ad24"
       ],
-      "generated_at": "2026-12-12 10:22:54.373366+00:00",
+      "generated_at": "2026-12-15 09:56:44.793527+00:00",
       "horizon_days": 5
     },
     {
-      "id": "9c1311bfe5875fbf9b0224691500709f225bc39e1fc587347e08a6e35052fe00",
-      "ticker": "NDAQ",
-      "direction": "neutral",
-      "confidence": 0.024,
-      "score": 0.024,
-      "sentiment_component": 0.0,
-      "event_component": 0.0,
-      "price_component": 0.027,
-      "evidence_ids": [
-        "cb8a4ed15cd1810b4febc946981f555013ef0f3c10158f93763db231a1a6d484",
-        "7bbcaa493709f888edabd10ccce9130610cd2eef51bee064091a61d094539757",
-        "15d12df4ccd50580fc98f6e8bb4ca1c7353f74d342d6e4b6d1a860b580282951",
-        "39937d013044386c146e2ccfba4785d0109abb65a9ac17041217adf189eade64",
-        "e1dbc192a3c3ea5af8b17e6008d47ff0f0dfee30ce7536924b6ef4e1ff368b81",
-        "2991091433f8a7ba892e3897fd9140373520617f2da1fa81d5e0638ff0b64a7f",
-        "73864cc122d7bf0ff2dc3d6cfc7aed39c3c6a49c098f567c3ca38713a43719ae"
-      ],
-      "generated_at": "2026-12-12 10:22:54.754834+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "96d7491034d7c61f3a6cc3fa3da06f8cf26dd668af2b763f8258f408cfb26498",
+      "id": "436cbf42070abfa08d29e387cb0eefbf93e8787eb278b1d6844255061b9e74e8",
       "ticker": "META",
-      "direction": "bullish",
-      "confidence": 0.422,
-      "score": 0.63,
+      "direction": "neutral",
+      "confidence": 0.104,
+      "score": 0.11,
       "sentiment_component": -0.0,
       "event_component": 0.0,
-      "price_component": 0.702,
+      "price_component": 0.117,
       "evidence_ids": [
-        "cb8a4ed15cd1810b4febc946981f555013ef0f3c10158f93763db231a1a6d484",
+        "5bf8d4198d886c3364414c0e25c88144a72fd60ee0dc215733c8e73bd77649e8",
+        "be190fe4349e20565f1a20af78b8417e0d956a302aaaed73fa9c64c1dbc88c87",
         "1073148a19ae26e8626c149b454b676f3cc830fec41ef45864cb30a90d9914bc",
-        "83ee5437906a45bb63a8fc646d17de23ecdfd6f0f0ba07e04ded9c2d8e23f135",
-        "1fd6e5cd8aa7837ae7b0901a6090d62104da1899e452d53cb4d9db8187e6e56b",
-        "ef4d4322ea4b5ef2a837fdd10e9e090361a3b76c81ec869be8eeb6689524f65c",
-        "47085af33def78c3ec95a926ce3a0b136fbf6ac8cdb4340c52979a9322a0178a",
-        "604b2546544323e07f9d47ff48461aa83d4417a73bd03cd3c014b7f3a001006a",
-        "dd9e141d1aa6393ef1606da754ca609902d0de9458589d32796f92c2c4785e10"
+        "2c5f46d77871f33aaadb1f137d4b24b4d637ee141fe76720542955b7d1937ea3",
+        "9c482006636dcf2cf3fe95ce86aa84ad9bba010892612a37c0310924285fdd0b",
+        "9d5db8213617b4341f04dec3a2b659b59c3e2a67a36f8864700276f7da04c848",
+        "af7309a06b6714f7e25cdfa3cc9d6731062fc9a01247464e3e33e1bc648c8701",
+        "63835751dc562a38320a360420c627c2d0b7e443b8acc7d86eecfbdf6c6828d8",
+        "13996a49c3070e41e6e65589ce6a319630ed5d3fc8b2d8f5c2cecc10bd6bce83",
+        "23d30578f6bfae5a47c69761a597c888dd53b1a9a282aaa593ead11cdedc3cce",
+        "99ef8aa2d69752e5ac6f7228dcb199311d265e5330330794dafd44673f2f1616",
+        "88b4380eb229adf5eab30316fa3a7dd750283a69248429d57420745b000ab4b4",
+        "307005f281b335243bb38c9f55f8c428289dac7fcf0df35f65a29b09774c709b"
       ],
-      "generated_at": "2026-12-12 10:22:55.001000+00:00",
+      "generated_at": "2026-12-15 09:56:45.313372+00:00",
       "horizon_days": 5
     },
     {
-      "id": "680f3037435bd598e7c4aa804f8a880eac06fa5094be57c2ce2303de19a7dbe7",
-      "ticker": "NFLX",
-      "direction": "bullish",
-      "confidence": 0.408,
-      "score": 0.593,
+      "id": "531df75471e5e0eaebe37caa9fa3459d06d8877de9cf8c3623118f9fa92d26fd",
+      "ticker": "GOOGL",
+      "direction": "bearish",
+      "confidence": 0.324,
+      "score": -0.407,
       "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": 0.66,
+      "price_component": -0.431,
       "evidence_ids": [
-        "222e1cdf4a22051137d183483758febd176c0f8983488408fdd8f630cb9d3268",
-        "8ff6800d4893ee616947940ea90a86ea5c02127fd5f6ffbfc281b98dcbed0b92"
+        "5bf8d4198d886c3364414c0e25c88144a72fd60ee0dc215733c8e73bd77649e8",
+        "620325452be7601359da7115b57a5f8fee0fbf02384f8a392368fb0dc6dba996",
+        "be190fe4349e20565f1a20af78b8417e0d956a302aaaed73fa9c64c1dbc88c87",
+        "1f5a4691cac74b0dbe8f58f2588ce6236a06f42e5e8d8976ce53392f12b260fb",
+        "8c360d9f2fb160cf04bb0f7cedff9b0681508c4ae945a650605662922e089512",
+        "cc536b2deb80b49bc129f908d25375fee2047bdd758b22f1a669a8ea5e5fcf59",
+        "0929919f0e9cd500359a2224b2d9392032ce1787833632ab2a7ec4e2676e19f3",
+        "8922b7364609efd826d3bb3d22a90351cf1fcf08be2cfea2549611e6fafae92f",
+        "b90eeefbb7269fd2b9a7a78f2dd4d7126fd0c1247965a057f99d5b3f43eeb26b",
+        "f3dab69a38fa248714c4db4cb27050e20eec9cace3b9a6e5960a6409f702e634",
+        "13996a49c3070e41e6e65589ce6a319630ed5d3fc8b2d8f5c2cecc10bd6bce83"
       ],
-      "generated_at": "2026-12-12 10:22:55.236611+00:00",
+      "generated_at": "2026-12-15 09:56:45.570708+00:00",
       "horizon_days": 5
     },
     {
-      "id": "c9ed9eb682ed5cccc146d5985f2bc0824b3e7fd09c4970a08c2782753cd06aee",
+      "id": "4838918f21ca99526a3a74e16ea1902e261cab53eb9278e94cd49392a1dc1a4b",
+      "ticker": "AAPL",
+      "direction": "bearish",
+      "confidence": 0.41,
+      "score": -0.576,
+      "sentiment_component": -0.0,
+      "event_component": 0.0,
+      "price_component": -0.611,
+      "evidence_ids": [
+        "7f819cf73fce43ff5a457f6ab3b5b37ee539626dc7fb2f5f3b7e7263897251a2",
+        "7197c18b60b511f9fd7d9df2b3e7c0f5fab7b3512288b26d1963d18f0cb24b7b",
+        "411459995031c9c75ddab32e309948478fd287fe6409cbff5a3f6ee913dea168",
+        "3b843c87346b5b12df543fe316e24ae0b7fbabfe80d79438e9dec66a04ce91c2",
+        "bf9d98fa627ec59269e6dea4cbccba7af6cb5296b401d15767ccf2490980a60c",
+        "e9b6e3dc4f448aa18a288f77bfdcf19364602e78d7fd2dda28834b53e4b75c98",
+        "1f5a4691cac74b0dbe8f58f2588ce6236a06f42e5e8d8976ce53392f12b260fb",
+        "4fd8716cab7aa790de11009572a2f0e1e3fa03ec37e801a9ba29733b6d4b3514",
+        "9c482006636dcf2cf3fe95ce86aa84ad9bba010892612a37c0310924285fdd0b"
+      ],
+      "generated_at": "2026-12-15 09:56:45.863967+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "76071379e8a017da38affec63b17694f544986cdb33f55bbe2a7707957d8f536",
+      "ticker": "DIS",
+      "direction": "neutral",
+      "confidence": 0.06,
+      "score": -0.062,
+      "sentiment_component": -0.0,
+      "event_component": 0.0,
+      "price_component": -0.065,
+      "evidence_ids": [
+        "620325452be7601359da7115b57a5f8fee0fbf02384f8a392368fb0dc6dba996",
+        "51a6a0b3331f2fc01e4a5465a5cb1373a6f080e0cd197de30023670e3dc99dd1"
+      ],
+      "generated_at": "2026-12-15 09:56:46.188996+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "bf53f09142d4542f4802d622d66ef288686bb80940bf130b00704d6f66b6b2cb",
+      "ticker": "DRI",
+      "direction": "bearish",
+      "confidence": 0.226,
+      "score": -0.258,
+      "sentiment_component": -0.02,
+      "event_component": 0.0,
+      "price_component": -0.272,
+      "evidence_ids": [
+        "709d541c91f8c26e2d2c114c25c688d068a717e5585d42a4bd173fe3d555ad24"
+      ],
+      "generated_at": "2026-12-15 09:56:46.787686+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "23e8fce7224bb4ac15cadff3e9110596247f6b689db845581a5e75bb754e2425",
+      "ticker": "BA",
+      "direction": "bearish",
+      "confidence": 0.416,
+      "score": -0.59,
+      "sentiment_component": -0.0,
+      "event_component": 0.0,
+      "price_component": -0.626,
+      "evidence_ids": [
+        "bca7839a04583cf93e5857bf05a4642e43a079b896595871037f2a649183a861",
+        "a137f887e07e3c870fbf6bc0341fba7873e60415ed1f5158cc0b488c3d9cf636"
+      ],
+      "generated_at": "2026-12-15 09:56:47.103276+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "905d3b10231c2f05cf064c147ac7d9f00da0ca2d46120025c89cdfbcc87ed7a8",
+      "ticker": "MSFT",
+      "direction": "bearish",
+      "confidence": 0.403,
+      "score": -0.56,
+      "sentiment_component": -0.0,
+      "event_component": 0.0,
+      "price_component": -0.594,
+      "evidence_ids": [
+        "be190fe4349e20565f1a20af78b8417e0d956a302aaaed73fa9c64c1dbc88c87",
+        "90d60224af8e048ee515c64147599c548659d14b82a41a4d2ddb9511133cc6d4",
+        "7197c18b60b511f9fd7d9df2b3e7c0f5fab7b3512288b26d1963d18f0cb24b7b",
+        "411459995031c9c75ddab32e309948478fd287fe6409cbff5a3f6ee913dea168",
+        "ff5c461dac4a1c5f761515fb695b70c67e19d551c4598925414bba88b280ee73",
+        "e9b6e3dc4f448aa18a288f77bfdcf19364602e78d7fd2dda28834b53e4b75c98",
+        "2c5f46d77871f33aaadb1f137d4b24b4d637ee141fe76720542955b7d1937ea3",
+        "a43af3a3f3c1c57a476b62466e8ecfca0a89d8ff298a37d8811abb9290ebb2d5",
+        "1ae75e6f295d149737d10617cf2e885abf4f8cd80d70a67650938e58d8fa2d61",
+        "8c360d9f2fb160cf04bb0f7cedff9b0681508c4ae945a650605662922e089512",
+        "9c482006636dcf2cf3fe95ce86aa84ad9bba010892612a37c0310924285fdd0b"
+      ],
+      "generated_at": "2026-12-15 09:56:47.377259+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "2e7abbb3309be964d4b50cdced01a9200112909bad37ab0ebe016a231e34fd2d",
       "ticker": "AMZN",
       "direction": "neutral",
-      "confidence": 0.051,
-      "score": -0.053,
+      "confidence": 0.05,
+      "score": -0.051,
       "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": -0.059,
+      "price_component": -0.054,
       "evidence_ids": [
-        "222e1cdf4a22051137d183483758febd176c0f8983488408fdd8f630cb9d3268",
+        "be190fe4349e20565f1a20af78b8417e0d956a302aaaed73fa9c64c1dbc88c87",
         "7bbcaa493709f888edabd10ccce9130610cd2eef51bee064091a61d094539757",
-        "ef4d4322ea4b5ef2a837fdd10e9e090361a3b76c81ec869be8eeb6689524f65c",
-        "5d1f95843aace23905a342f1f7ba957c1e185084a8db9c4ddcfe8db1b2745499",
-        "7ac80e07a1a0792545a54f7933014c85daa6d39e653ba658032a449e30632714",
-        "512404960d5754802fa77a07c0daf50cbcadb2a722dde860a7904dcdcb4e694f",
-        "8ff6800d4893ee616947940ea90a86ea5c02127fd5f6ffbfc281b98dcbed0b92",
-        "dd9e141d1aa6393ef1606da754ca609902d0de9458589d32796f92c2c4785e10",
-        "99c227afe823b90990d216294fda633ae580c01b2ebd240733fcec5dd27a9acd",
-        "8e1cf476c61fd76a626a6a265a5791c9ab5a509a62e6abac304b73eed0ddb18b"
+        "fcbfeaf647b7f674e7a6754d282f22f4a59a909825caa02093587e40fcc186a3",
+        "9d5db8213617b4341f04dec3a2b659b59c3e2a67a36f8864700276f7da04c848",
+        "aa1a16a7d3e65f75eb9a071f87634c39548958ae944a2f572dc43751cb19dfec",
+        "6f810f8f25447763052dd504a4405dae1c0c8e856c50b55c8df1c933d4d5ea03",
+        "0929919f0e9cd500359a2224b2d9392032ce1787833632ab2a7ec4e2676e19f3",
+        "63835751dc562a38320a360420c627c2d0b7e443b8acc7d86eecfbdf6c6828d8"
       ],
-      "generated_at": "2026-12-12 10:22:55.483981+00:00",
+      "generated_at": "2026-12-15 09:56:47.617661+00:00",
       "horizon_days": 5
     },
     {
-      "id": "2af0ba66f77dc3899783be32d7dfa10cb10e2ac5ab47626c3864ffd60b5b5299",
+      "id": "b483c7edcebf0d08a84a7d91526b9304ad190b8571b2e7d7461ac135a410b905",
       "ticker": "COIN",
-      "direction": "bullish",
-      "confidence": 0.246,
-      "score": 0.291,
+      "direction": "neutral",
+      "confidence": 0.118,
+      "score": -0.126,
       "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": 0.324,
+      "price_component": -0.134,
       "evidence_ids": [
         "3f7b441e336c12a8d33402c47af39acdc70bea70d6fe795b1ba32768f35a51e3",
-        "83ee5437906a45bb63a8fc646d17de23ecdfd6f0f0ba07e04ded9c2d8e23f135",
-        "2f6a52a1ece58536ee9e7b57e855e2cfdb4060ef27d9879c130efd62976980e1",
-        "6d902c5bf99f7b22785319eab7785ffbe985515ba46e00fb46453f4ef78dc4e2",
-        "80744c895f990547b01cc60a8a3744ee19c275f00bc79ac6f17a5e85f0d038d5",
-        "4786b118a0c5982564ec07ad4a5c88ca63545611ec40d8e3c2ead3081eb765d6",
-        "73864cc122d7bf0ff2dc3d6cfc7aed39c3c6a49c098f567c3ca38713a43719ae",
-        "f878fffad1cffb9fcb86d4447e5a85a58fb4b923dfcc771f34a601d6d11bb7d0"
+        "fe01a6fea7a1002b5030ea5ecbcc1fd4320554ab1ba15d8415d865731073e1ff",
+        "bf9d98fa627ec59269e6dea4cbccba7af6cb5296b401d15767ccf2490980a60c",
+        "64d8e08a6154bc2584b4bf2500e227d5aa970bf83297c334a0730fa7b7a7728d",
+        "4e1c3b2a1b89e63208d8585ac88543a6d9c9530473914a6bd9d882ad8dcb1490",
+        "bbeaedc82b62bd9cfd558300790c30397207fbd6fb9f86c65853b6574321c3c2",
+        "c5394f7cc3f36f70cf70752e4dda6be8a810b2366c91c768f39644498c3fd788",
+        "307005f281b335243bb38c9f55f8c428289dac7fcf0df35f65a29b09774c709b"
       ],
-      "generated_at": "2026-12-12 10:22:55.738846+00:00",
+      "generated_at": "2026-12-15 09:56:47.864798+00:00",
       "horizon_days": 5
     },
     {
-      "id": "e8f7cfae3443feb2bcf1b39abd7cded0914dbf0da3d7fad13583e90206b62bbb",
+      "id": "8fb4407c86d85eeff81c2e96005f7c130c4816262f0b871d3a8008281dc0fdea",
       "ticker": "BLK",
       "direction": "bearish",
-      "confidence": 0.311,
-      "score": -0.391,
+      "confidence": 0.348,
+      "score": -0.449,
       "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": -0.435,
+      "price_component": -0.476,
       "evidence_ids": [
         "89d00e1c5afdc294eba5162051f8a276f07a1d84f6e835fdf8993032c61033aa"
       ],
-      "generated_at": "2026-12-12 10:22:56.017126+00:00",
+      "generated_at": "2026-12-15 09:56:48.184447+00:00",
       "horizon_days": 5
     },
     {
-      "id": "0b9bb0b32308634cc5878fc5541d865860f968101ae9f0bbb451612e38c16027",
-      "ticker": "NVDA",
-      "direction": "neutral",
-      "confidence": 0.177,
-      "score": -0.197,
-      "sentiment_component": 0.0,
-      "event_component": 0.0,
-      "price_component": -0.22,
-      "evidence_ids": [
-        "34d37baac0f43bc172afcb858367c73c1811ed0208ca068e0611b394b1719e38",
-        "a0b0c482bcae211d6c9cfc88e57d37eb4ad7bcb14b47859df450d252e38b0908",
-        "4a64cb80840c03629f0257acdcc6c70ffcc34b2c67c4539b2addaa997c7273ca",
-        "39937d013044386c146e2ccfba4785d0109abb65a9ac17041217adf189eade64",
-        "2f6a52a1ece58536ee9e7b57e855e2cfdb4060ef27d9879c130efd62976980e1",
-        "15c4efbf35aa5b74280e12a903b45c5976a8597bb0b4b07f50a54515d1166dbe"
-      ],
-      "generated_at": "2026-12-12 10:22:56.283612+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "56158e16b173dec5fc85221d75bfd8b5bf82cb153d83b0ad209856c810f54e3f",
+      "id": "fa34db78457df9565ec9876c751dab0132f0003709b672c6ca4feda271afdbce",
       "ticker": "COST",
       "direction": "bearish",
-      "confidence": 0.447,
-      "score": -0.716,
+      "confidence": 0.481,
+      "score": -0.803,
       "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": -0.798,
+      "price_component": -0.851,
       "evidence_ids": [
         "725e4d95a37adc16819bd364de1bab030eeadb89cf1c9d795f0be5acd52f3308"
       ],
-      "generated_at": "2026-12-12 10:22:56.560027+00:00",
+      "generated_at": "2026-12-15 09:56:48.438546+00:00",
       "horizon_days": 5
     },
     {
-      "id": "b0c7970316f464fe92a2a27590bef789f440c8470128e749013fb308e0911e2a",
-      "ticker": "AMD",
-      "direction": "neutral",
-      "confidence": 0.141,
-      "score": -0.154,
-      "sentiment_component": 0.0,
-      "event_component": 0.0,
-      "price_component": -0.171,
-      "evidence_ids": [
-        "8e933dc36ab2204be80995c80cdb20a939e37b0ae3abbda539bb5ea1aa0f3e74",
-        "e1dbc192a3c3ea5af8b17e6008d47ff0f0dfee30ce7536924b6ef4e1ff368b81",
-        "15c4efbf35aa5b74280e12a903b45c5976a8597bb0b4b07f50a54515d1166dbe"
-      ],
-      "generated_at": "2026-12-12 10:22:56.790697+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "48691441a5e4d684d950cec88c06f0eeb9d77ae7416e9bc5629b4151ffd61f3d",
-      "ticker": "AAPL",
-      "direction": "neutral",
-      "confidence": 0.203,
-      "score": -0.231,
-      "sentiment_component": -0.0,
-      "event_component": 0.0,
-      "price_component": -0.257,
-      "evidence_ids": [
-        "f3bb63506286ab4b1ad2b85b748b2f7b697799ef2fc8f070a61d81ccc687fe93",
-        "47abb63c8771d1ecf1d6174e7cf36316b5b27f806104fb4cf0bb8631883a0721",
-        "b64d5782983f2b787c598cb39bdad8bb178be3278546dbf472d463872a9d1ed3",
-        "39937d013044386c146e2ccfba4785d0109abb65a9ac17041217adf189eade64",
-        "d41827d45814259e2145cdb2e802fb3371772cd505eaa09bf353fbf31d11cc73",
-        "71ceb55e6bb4860071108663dfbcfd7673b68632f330c9d4eac93367cdaf9e58",
-        "1fd6e5cd8aa7837ae7b0901a6090d62104da1899e452d53cb4d9db8187e6e56b",
-        "f4dc8cb29fc3ca65d1b42510d52f4e3056526fd994a44a55c9ff1f1d9966fd5d",
-        "2f6a52a1ece58536ee9e7b57e855e2cfdb4060ef27d9879c130efd62976980e1",
-        "e1dbc192a3c3ea5af8b17e6008d47ff0f0dfee30ce7536924b6ef4e1ff368b81",
-        "15c4efbf35aa5b74280e12a903b45c5976a8597bb0b4b07f50a54515d1166dbe",
-        "2311cc3f07c3a9288564c9bf4c94a59ce7f179b29fb4ded5c39ea05c57644782"
-      ],
-      "generated_at": "2026-12-12 10:22:57.088286+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "9fa1cbe47d84db621078def3cfcac7788b0f1074032e446140fa512074debc82",
-      "ticker": "MSFT",
-      "direction": "neutral",
-      "confidence": 0.151,
-      "score": -0.165,
-      "sentiment_component": -0.0,
-      "event_component": 0.0,
-      "price_component": -0.184,
-      "evidence_ids": [
-        "39937d013044386c146e2ccfba4785d0109abb65a9ac17041217adf189eade64",
-        "6c942a2afd75e8363ee1f2bb0d68f7b0b79de94c8885a6d08b3459408c770df5",
-        "3da700c75f168df07d821c5b9b6d37b9afb618f24b8ac32b89960d6149c82835",
-        "076b8252f49e1f55c147f06f12cc84d952003a698b3a615158fb20a8bbba5994",
-        "75046edbe38e9ab0457957cc1241b4c010e1bde2d7cb49eb765ed2f25b81c762"
-      ],
-      "generated_at": "2026-12-12 10:22:57.345361+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "bf425ce5de678c944124d042453574433c8526e7996f1c511000686eed34e2a5",
-      "ticker": "GOOG",
+      "id": "18457c80fb0022bcde85efe8d3587c7bafb00b67cacac8e6a6a87a73dd504d52",
+      "ticker": "NDAQ",
       "direction": "bearish",
-      "confidence": 0.269,
-      "score": -0.323,
+      "confidence": 0.282,
+      "score": -0.34,
       "sentiment_component": 0.0,
       "event_component": 0.0,
       "price_component": -0.36,
       "evidence_ids": [
-        "39937d013044386c146e2ccfba4785d0109abb65a9ac17041217adf189eade64"
+        "7bbcaa493709f888edabd10ccce9130610cd2eef51bee064091a61d094539757",
+        "15d12df4ccd50580fc98f6e8bb4ca1c7353f74d342d6e4b6d1a860b580282951",
+        "7197c18b60b511f9fd7d9df2b3e7c0f5fab7b3512288b26d1963d18f0cb24b7b",
+        "e9b6e3dc4f448aa18a288f77bfdcf19364602e78d7fd2dda28834b53e4b75c98",
+        "616773a00cae1f78b43c610e08424433a01380a6d230620873f95ef1876ed0af"
       ],
-      "generated_at": "2026-12-12 10:22:57.860189+00:00",
+      "generated_at": "2026-12-15 09:56:48.930780+00:00",
       "horizon_days": 5
     },
     {
-      "id": "e9d78c9babd425258c0b353de58033656232e5c64f5ce9540630b908020a46cd",
-      "ticker": "GOOGL",
-      "direction": "bearish",
-      "confidence": 0.251,
-      "score": -0.298,
+      "id": "ddbe0eb617ebe7164c51e042ad8e75820a93a47c275ac4f6f86104815fdf7b9c",
+      "ticker": "AMD",
+      "direction": "neutral",
+      "confidence": 0.101,
+      "score": -0.107,
       "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": -0.332,
+      "price_component": -0.114,
       "evidence_ids": [
-        "39937d013044386c146e2ccfba4785d0109abb65a9ac17041217adf189eade64",
-        "1fd6e5cd8aa7837ae7b0901a6090d62104da1899e452d53cb4d9db8187e6e56b",
-        "f4dc8cb29fc3ca65d1b42510d52f4e3056526fd994a44a55c9ff1f1d9966fd5d",
-        "ef4d4322ea4b5ef2a837fdd10e9e090361a3b76c81ec869be8eeb6689524f65c",
-        "0c6944abc41160c012027239874f6b7d3b4679c6b125d004be65c0d3efa4cf5f",
-        "604b2546544323e07f9d47ff48461aa83d4417a73bd03cd3c014b7f3a001006a",
-        "98a03f3ac9404aee97bc3afd11abd929b75841e9f388f79fd535c8dc8f0b2cf9",
-        "ed56e43a393edbdaf8e8c83f710d9892c2835fdf15e5be31cc9a3549b7c29b96",
-        "8e1cf476c61fd76a626a6a265a5791c9ab5a509a62e6abac304b73eed0ddb18b",
-        "8989ef560756a90c104eb4211ae70533b9fd2622e94ac025b37dbd583406576a"
+        "8e933dc36ab2204be80995c80cdb20a939e37b0ae3abbda539bb5ea1aa0f3e74"
       ],
-      "generated_at": "2026-12-12 10:22:58.113490+00:00",
+      "generated_at": "2026-12-15 09:56:49.171749+00:00",
       "horizon_days": 5
     },
     {
-      "id": "f4cad2e10c969ddd71eef9b3f81bb528f60e2c45c32e397e8b48b03c13d0e46b",
+      "id": "d1f73709bf02ccb25fcad0e06be3338fadb9ac5cc94cf71ce4350f1714427a63",
+      "ticker": "QYLD",
+      "direction": "neutral",
+      "confidence": 0.024,
+      "score": 0.025,
+      "sentiment_component": 0.037,
+      "event_component": 0.0,
+      "price_component": 0.024,
+      "evidence_ids": [
+        "ff5c461dac4a1c5f761515fb695b70c67e19d551c4598925414bba88b280ee73"
+      ],
+      "generated_at": "2026-12-15 09:56:49.430582+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "7cc9b6379c816e70321134a141ac1aaa42439715f6293db74b2a539a0dafad46",
+      "ticker": "TSLA",
+      "direction": "neutral",
+      "confidence": 0.054,
+      "score": -0.056,
+      "sentiment_component": 0.0,
+      "event_component": 0.0,
+      "price_component": -0.059,
+      "evidence_ids": [
+        "3b843c87346b5b12df543fe316e24ae0b7fbabfe80d79438e9dec66a04ce91c2",
+        "616773a00cae1f78b43c610e08424433a01380a6d230620873f95ef1876ed0af",
+        "566d0d1727917490e76fce967f70b762e4152cd636f95fa4b04348f7b9fd8936"
+      ],
+      "generated_at": "2026-12-15 09:56:49.660532+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "992196635f467e64cab14bbe813deadea9b228549c326d2664391b4a63301706",
+      "ticker": "WMT",
+      "direction": "bearish",
+      "confidence": 0.244,
+      "score": -0.284,
+      "sentiment_component": 0.0,
+      "event_component": 0.0,
+      "price_component": -0.301,
+      "evidence_ids": [
+        "3b843c87346b5b12df543fe316e24ae0b7fbabfe80d79438e9dec66a04ce91c2"
+      ],
+      "generated_at": "2026-12-15 09:56:49.987082+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "f2d6fa3be2a2518701516252cb388f5154d54d7b8537ab2116a64296ef504548",
+      "ticker": "QQQ",
+      "direction": "neutral",
+      "confidence": 0.123,
+      "score": -0.131,
+      "sentiment_component": -0.0,
+      "event_component": 0.0,
+      "price_component": -0.139,
+      "evidence_ids": [
+        "e9b6e3dc4f448aa18a288f77bfdcf19364602e78d7fd2dda28834b53e4b75c98"
+      ],
+      "generated_at": "2026-12-15 09:56:50.250877+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "480b45460dde94ae85c1c0c89725cd316f01b3dfc9300db786466c60fbecf396",
+      "ticker": "SCHW",
+      "direction": "neutral",
+      "confidence": 0.01,
+      "score": -0.01,
+      "sentiment_component": 0.025,
+      "event_component": 0.0,
+      "price_component": -0.012,
+      "evidence_ids": [
+        "e9b6e3dc4f448aa18a288f77bfdcf19364602e78d7fd2dda28834b53e4b75c98"
+      ],
+      "generated_at": "2026-12-15 09:56:50.556500+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "ef15d35fef7730ac90800dd40020ad08a6f68f5f6097c2cab9fc00919c09bf3c",
+      "ticker": "DELL",
+      "direction": "bearish",
+      "confidence": 0.22,
+      "score": -0.252,
+      "sentiment_component": 0.0,
+      "event_component": 0.0,
+      "price_component": -0.267,
+      "evidence_ids": [
+        "4fd8716cab7aa790de11009572a2f0e1e3fa03ec37e801a9ba29733b6d4b3514"
+      ],
+      "generated_at": "2026-12-15 09:56:50.791243+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "35bd69abbfaa2e7a2b6ab87f064012bc4e758a63949b99f6bae8ff62589109b6",
       "ticker": "JPM",
       "direction": "bearish",
-      "confidence": 0.363,
-      "score": -0.487,
+      "confidence": 0.461,
+      "score": -0.721,
       "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": -0.543,
+      "price_component": -0.765,
       "evidence_ids": [
-        "1fd6e5cd8aa7837ae7b0901a6090d62104da1899e452d53cb4d9db8187e6e56b",
-        "512404960d5754802fa77a07c0daf50cbcadb2a722dde860a7904dcdcb4e694f",
-        "dd9e141d1aa6393ef1606da754ca609902d0de9458589d32796f92c2c4785e10",
-        "b7f178547b4dc772ebe1360adca951fcc6f9b20ff12deb0a8dd2c36afe7b1b87",
-        "8e1cf476c61fd76a626a6a265a5791c9ab5a509a62e6abac304b73eed0ddb18b",
-        "370e72536c7d72beb61e2b40b33407e67215fc5af89634e265390e33a7fabec3",
-        "6c5d0bf7dc1b4914706c9e2b2c2ecd3e57efc0ff4974efc2893cb13868a1f9b3"
+        "0778e9960ff2acb1cd94987c632e35845090acb93fd5dea5b0b25ed75601606f",
+        "63835751dc562a38320a360420c627c2d0b7e443b8acc7d86eecfbdf6c6828d8"
       ],
-      "generated_at": "2026-12-12 10:22:58.405656+00:00",
+      "generated_at": "2026-12-15 09:56:51.075214+00:00",
       "horizon_days": 5
     },
     {
-      "id": "29f45c41d68f09d718f5185b33ca34194038b42acfc813a14c0266d05f0d6b4f",
-      "ticker": "MSTR",
-      "direction": "neutral",
-      "confidence": 0.169,
-      "score": -0.187,
-      "sentiment_component": -0.0,
-      "event_component": 0.0,
-      "price_component": -0.208,
-      "evidence_ids": [
-        "2f6a52a1ece58536ee9e7b57e855e2cfdb4060ef27d9879c130efd62976980e1"
-      ],
-      "generated_at": "2026-12-12 10:22:58.632752+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "647ff479bffdccb592e99b97a0ba78208760f2ccbcb9b655e03f792ef30d5406",
-      "ticker": "GS",
-      "direction": "neutral",
-      "confidence": 0.19,
-      "score": -0.214,
-      "sentiment_component": -0.0,
-      "event_component": 0.0,
-      "price_component": -0.239,
-      "evidence_ids": [
-        "2f6a52a1ece58536ee9e7b57e855e2cfdb4060ef27d9879c130efd62976980e1",
-        "6c942a2afd75e8363ee1f2bb0d68f7b0b79de94c8885a6d08b3459408c770df5"
-      ],
-      "generated_at": "2026-12-12 10:22:58.898965+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "f1d7b034fe42cc754bd406a048d0ebf2c0ae13ed056cd6dbce0e7d45db738ea9",
-      "ticker": "BTC",
-      "direction": "neutral",
-      "confidence": 0.199,
-      "score": -0.226,
-      "sentiment_component": 0.0,
-      "event_component": 0.0,
-      "price_component": -0.251,
-      "evidence_ids": [
-        "2f6a52a1ece58536ee9e7b57e855e2cfdb4060ef27d9879c130efd62976980e1"
-      ],
-      "generated_at": "2026-12-12 10:22:59.133738+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "09030b612f0857b6525cb0d0d7afa358994f0c726870fabb8ea70bdbfbb2378b",
-      "ticker": "ANT",
-      "direction": "neutral",
-      "confidence": 0.069,
-      "score": -0.072,
-      "sentiment_component": 0.0,
-      "event_component": 0.0,
-      "price_component": -0.08,
-      "evidence_ids": [
-        "2f6a52a1ece58536ee9e7b57e855e2cfdb4060ef27d9879c130efd62976980e1"
-      ],
-      "generated_at": "2026-12-12 10:22:59.392851+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "03a52c31bf21fbc92622c40cff9b772266fa56b5ac13bfbab59e29150d92423e",
-      "ticker": "INTC",
-      "direction": "neutral",
-      "confidence": 0.131,
-      "score": -0.141,
-      "sentiment_component": 0.0,
-      "event_component": 0.0,
-      "price_component": -0.157,
-      "evidence_ids": [
-        "e1dbc192a3c3ea5af8b17e6008d47ff0f0dfee30ce7536924b6ef4e1ff368b81",
-        "aa2e36c85008c65594d7ddb0b4efe8ba350a1562c956493ab453e5a0427c7547"
-      ],
-      "generated_at": "2026-12-12 10:22:59.683608+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "94c083433a84f6185a41acae99ebb85e11674fd0ba6a5ff67e6b9199d5b957ee",
-      "ticker": "TSM",
-      "direction": "bearish",
-      "confidence": 0.23,
-      "score": -0.268,
-      "sentiment_component": 0.0,
-      "event_component": 0.0,
-      "price_component": -0.298,
-      "evidence_ids": [
-        "15c4efbf35aa5b74280e12a903b45c5976a8597bb0b4b07f50a54515d1166dbe"
-      ],
-      "generated_at": "2026-12-12 10:22:59.948269+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "d32564dda02d7d04538d85172a33751a74714126c81059679a05e1f8373b86a0",
+      "id": "13efef9eaa9ec86166fb43c7a5c942891d8b34add924740aa905a6027402adf1",
       "ticker": "AVGO",
       "direction": "bullish",
-      "confidence": 0.305,
-      "score": 0.382,
+      "confidence": 0.352,
+      "score": 0.456,
       "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": 0.425,
+      "price_component": 0.483,
       "evidence_ids": [
-        "15c4efbf35aa5b74280e12a903b45c5976a8597bb0b4b07f50a54515d1166dbe",
-        "b7f178547b4dc772ebe1360adca951fcc6f9b20ff12deb0a8dd2c36afe7b1b87"
+        "fcbfeaf647b7f674e7a6754d282f22f4a59a909825caa02093587e40fcc186a3",
+        "b3d458749d05b9f46e4823536035f753746640f62f0a0783b1e25556fda4a612"
       ],
-      "generated_at": "2026-12-12 10:23:00.196547+00:00",
+      "generated_at": "2026-12-15 09:56:51.325513+00:00",
       "horizon_days": 5
     },
     {
-      "id": "01450d8c7062773f8f158327f89a8b04f06c4c857a4a53c85e4e63b74dd16745",
-      "ticker": "BA",
-      "direction": "bearish",
-      "confidence": 0.306,
-      "score": -0.383,
-      "sentiment_component": -0.0,
+      "id": "7c6edec4462b04cc8a91e83169eecadbe46b7116a3c632dd91971b5a45887aa4",
+      "ticker": "INTC",
+      "direction": "neutral",
+      "confidence": 0.142,
+      "score": -0.154,
+      "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": -0.427,
+      "price_component": -0.163,
       "evidence_ids": [
-        "54681bfa413a774044dd983af3db9348047417f3d3c8647f2b99d7f9f8c127ee"
+        "bbeaedc82b62bd9cfd558300790c30397207fbd6fb9f86c65853b6574321c3c2"
       ],
-      "generated_at": "2026-12-12 10:23:00.509449+00:00",
+      "generated_at": "2026-12-15 09:56:51.606728+00:00",
       "horizon_days": 5
     },
     {
-      "id": "0d3824f8a6de1120f0dcd52a4d11cf67752d7c841c1729cd4e9e3659dc88577e",
-      "ticker": "JNJ",
+      "id": "92ae90980a571f6b52f231fe1f54328cff2ad135837b843eba5e364f8e3b235b",
+      "ticker": "CRWD",
       "direction": "bearish",
-      "confidence": 0.33,
-      "score": -0.424,
-      "sentiment_component": 0.0,
-      "event_component": 0.0,
-      "price_component": -0.472,
-      "evidence_ids": [
-        "4adc7f09797bba6eb256271cd7ab8cbbdae5851d049161519e1d833dcf85414b"
-      ],
-      "generated_at": "2026-12-12 10:23:00.834669+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "70b52469ff68041e8b4acc87e8b49160c80e1ac1b96df84d0560259bf5e9ba0a",
-      "ticker": "T",
-      "direction": "bearish",
-      "confidence": 0.225,
-      "score": -0.261,
-      "sentiment_component": 0.0,
+      "confidence": 0.237,
+      "score": -0.275,
+      "sentiment_component": 0.003,
       "event_component": 0.0,
       "price_component": -0.291,
       "evidence_ids": [
-        "4adc7f09797bba6eb256271cd7ab8cbbdae5851d049161519e1d833dcf85414b"
+        "8c360d9f2fb160cf04bb0f7cedff9b0681508c4ae945a650605662922e089512"
       ],
-      "generated_at": "2026-12-12 10:23:01.115143+00:00",
+      "generated_at": "2026-12-15 09:56:51.840863+00:00",
       "horizon_days": 5
     },
     {
-      "id": "6d891695c50560c2b9745f44be4b10f5f2e51e35c987dd928e749cdc489e077b",
-      "ticker": "PG",
-      "direction": "bearish",
-      "confidence": 0.229,
-      "score": -0.266,
+      "id": "8f77cb2e6e4947e80bcb11948a5ff591c8136e9ef19cf03eade9ab55527439f1",
+      "ticker": "CSCO",
+      "direction": "bullish",
+      "confidence": 0.331,
+      "score": 0.416,
+      "sentiment_component": 0.008,
+      "event_component": 0.0,
+      "price_component": 0.441,
+      "evidence_ids": [
+        "8c360d9f2fb160cf04bb0f7cedff9b0681508c4ae945a650605662922e089512"
+      ],
+      "generated_at": "2026-12-15 09:56:52.094405+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "4647dc630dd640d23f177cf5a196421de2e0c024a25f98a9e521fd0b4183d6fb",
+      "ticker": "PANW",
+      "direction": "neutral",
+      "confidence": 0.184,
+      "score": -0.206,
+      "sentiment_component": 0.011,
+      "event_component": 0.0,
+      "price_component": -0.219,
+      "evidence_ids": [
+        "8c360d9f2fb160cf04bb0f7cedff9b0681508c4ae945a650605662922e089512"
+      ],
+      "generated_at": "2026-12-15 09:56:52.323386+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "d704452374c0bb32001683d0c2a3bd7ebcba509784479cf857f186492727dce0",
+      "ticker": "ANT",
+      "direction": "neutral",
+      "confidence": 0.143,
+      "score": 0.154,
       "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": -0.296,
+      "price_component": 0.164,
       "evidence_ids": [
-        "4adc7f09797bba6eb256271cd7ab8cbbdae5851d049161519e1d833dcf85414b"
+        "cc536b2deb80b49bc129f908d25375fee2047bdd758b22f1a669a8ea5e5fcf59"
       ],
-      "generated_at": "2026-12-12 10:23:01.414890+00:00",
+      "generated_at": "2026-12-15 09:56:52.554096+00:00",
       "horizon_days": 5
     },
     {
-      "id": "c417a59e2557ba03a18b8a8f937c3112c6cfc992a2caa159ba0a7c0f62a8ce03",
-      "ticker": "BBY",
+      "id": "b87725cc2187ba71d031f85e921e14c5bebf2aa62288dcb15e4d1d103bbd35a7",
+      "ticker": "ELVA",
       "direction": "bearish",
-      "confidence": 0.348,
-      "score": -0.493,
-      "sentiment_component": 0.111,
+      "confidence": 0.37,
+      "score": -0.491,
+      "sentiment_component": 0.005,
       "event_component": 0.0,
-      "price_component": -0.562,
+      "price_component": -0.521,
       "evidence_ids": [
-        "80744c895f990547b01cc60a8a3744ee19c275f00bc79ac6f17a5e85f0d038d5"
+        "eae28ad01c334e2b702c61fd0df148e3cc261226dc62e6f8f039db10d3a9c4d7"
       ],
-      "generated_at": "2026-12-12 10:23:01.670623+00:00",
+      "generated_at": "2026-12-15 09:56:52.789029+00:00",
       "horizon_days": 5
     },
     {
-      "id": "8948fb43d8641f5e4e10fda85e9be530af9a72f8da56aa76aef43a3f7bed3f8b",
-      "ticker": "SHOP",
-      "direction": "bullish",
-      "confidence": 0.418,
-      "score": 0.611,
-      "sentiment_component": 0.018,
+      "id": "48287ba515180cb273f4cd9f07e0eda196085ab78f253262d614d99527edcde7",
+      "ticker": "MGNI",
+      "direction": "neutral",
+      "confidence": 0.028,
+      "score": 0.029,
+      "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": 0.678,
+      "price_component": 0.03,
       "evidence_ids": [
-        "73864cc122d7bf0ff2dc3d6cfc7aed39c3c6a49c098f567c3ca38713a43719ae"
+        "b90eeefbb7269fd2b9a7a78f2dd4d7126fd0c1247965a057f99d5b3f43eeb26b"
       ],
-      "generated_at": "2026-12-12 10:23:01.907198+00:00",
+      "generated_at": "2026-12-15 09:56:53.029461+00:00",
       "horizon_days": 5
     },
     {
-      "id": "7690e09235f0d6e3f1d67f5f4951bc91c5c6e5580bbacb08f7de05c61de61d5d",
+      "id": "95103656c8155c6dd8c4ef5fd0198e0ce2133c4f10073e25bcdddf3367eca872",
       "ticker": "WFC",
       "direction": "bearish",
-      "confidence": 0.456,
-      "score": -0.755,
+      "confidence": 0.499,
+      "score": -0.951,
       "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": -0.84,
+      "price_component": -1.0,
       "evidence_ids": [
-        "ed56e43a393edbdaf8e8c83f710d9892c2835fdf15e5be31cc9a3549b7c29b96",
-        "8989ef560756a90c104eb4211ae70533b9fd2622e94ac025b37dbd583406576a",
-        "fcd3ec0fb3156cffd60b1900bee8193e3c51ad28f4a8fdacfb9a1b9cc1c4b77f"
+        "b90eeefbb7269fd2b9a7a78f2dd4d7126fd0c1247965a057f99d5b3f43eeb26b",
+        "99ef8aa2d69752e5ac6f7228dcb199311d265e5330330794dafd44673f2f1616"
       ],
-      "generated_at": "2026-12-12 10:23:02.199994+00:00",
+      "generated_at": "2026-12-15 09:56:53.551083+00:00",
       "horizon_days": 5
     },
     {
-      "id": "a808aebe86def703d7274a29cb69e4e94710a97f29274ddb8f3ac519d8319d89",
-      "ticker": "UBER",
-      "direction": "bearish",
-      "confidence": 0.417,
-      "score": -0.618,
-      "sentiment_component": 0.001,
-      "event_component": 0.0,
-      "price_component": -0.688,
-      "evidence_ids": [
-        "ed56e43a393edbdaf8e8c83f710d9892c2835fdf15e5be31cc9a3549b7c29b96",
-        "8989ef560756a90c104eb4211ae70533b9fd2622e94ac025b37dbd583406576a",
-        "430c751813129db7e1735881d1e6e6f6ea86b11bab51f5a13ea52b46e77d84b5"
-      ],
-      "generated_at": "2026-12-12 10:23:02.441418+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "6ae154f2f21a651e775d5a9cc3c12d279c011fd3247a477795175f70bd6f5201",
-      "ticker": "TSLA",
-      "direction": "bearish",
-      "confidence": 0.432,
-      "score": -0.664,
-      "sentiment_component": 0.0,
-      "event_component": 0.0,
-      "price_component": -0.739,
-      "evidence_ids": [
-        "ed56e43a393edbdaf8e8c83f710d9892c2835fdf15e5be31cc9a3549b7c29b96",
-        "60a5e30f23056f8030d6aa1e87cb1ce328cd7335a671a0c1f08ccdcdb3385379",
-        "7f22d01ee6b9ca9b409d04d0b2450ea158c85ac3f557d162d7c57362c56a9544",
-        "edf53d0e713a65720be5a354a9dfb5befe36ee6617c8c10d245ce0129baf8593",
-        "4bb545da77d175a72ae3075a2798fade210384e3ae637f684493a39f75fdd31b",
-        "4c4d29ed7b496c1f830d4a784f5984c9243fbe0a31888601c1a71f1dc44e212a",
-        "5025e0fcf8864ded6b260d02c18c3c8adce4b4364e29fa7bc563f65867330512",
-        "787df77d0a0b8202c7b51b3ce98653a8c6302bdc6c0b73f45ca8db7d250b2eba",
-        "8989ef560756a90c104eb4211ae70533b9fd2622e94ac025b37dbd583406576a",
-        "fcd3ec0fb3156cffd60b1900bee8193e3c51ad28f4a8fdacfb9a1b9cc1c4b77f",
-        "430c751813129db7e1735881d1e6e6f6ea86b11bab51f5a13ea52b46e77d84b5"
-      ],
-      "generated_at": "2026-12-12 10:23:02.690913+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "e2c54a97571f0462e8aec0c5a7d36e848001844da3bec2a6d3dd484ef1d2a7da",
-      "ticker": "HONA",
+      "id": "f4b74a21632208e8dfe1e67897e179ae8fdfe1e26708d6c3190669cc869a4963",
+      "ticker": "ORCL",
       "direction": "neutral",
-      "confidence": 0.074,
-      "score": -0.077,
-      "sentiment_component": 0.018,
-      "event_component": 0.0,
-      "price_component": -0.088,
-      "evidence_ids": [
-        "69fa0d0acca038e16fc0b1befac575f94a1fe9bd248ec62a767716e541469799"
-      ],
-      "generated_at": "2026-12-12 10:23:02.927620+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "0f127acfd12d4d3498f91901b45fd0c6b7e88888435d639984f48a8cb9b64393",
-      "ticker": "TTWO",
-      "direction": "neutral",
-      "confidence": 0.004,
-      "score": 0.005,
-      "sentiment_component": 0.002,
-      "event_component": 0.0,
-      "price_component": 0.005,
-      "evidence_ids": [
-        "47d8e316e22b564678dcfe1f68253b6dad68396771c0748a17b1c27057134f6b"
-      ],
-      "generated_at": "2026-12-12 10:23:03.168341+00:00",
-      "horizon_days": 5
-    },
-    {
-      "id": "d65c4edbd68a5ea58ad6d8a7a2fc49f3ee3b68a5476ea39d11943952060743db",
-      "ticker": "RIVN",
-      "direction": "neutral",
-      "confidence": 0.077,
-      "score": -0.081,
+      "confidence": 0.129,
+      "score": 0.138,
       "sentiment_component": -0.0,
       "event_component": 0.0,
-      "price_component": -0.09,
+      "price_component": 0.147,
       "evidence_ids": [
-        "60a5e30f23056f8030d6aa1e87cb1ce328cd7335a671a0c1f08ccdcdb3385379"
+        "13996a49c3070e41e6e65589ce6a319630ed5d3fc8b2d8f5c2cecc10bd6bce83"
       ],
-      "generated_at": "2026-12-12 10:23:03.395817+00:00",
+      "generated_at": "2026-12-15 09:56:53.829193+00:00",
       "horizon_days": 5
     },
     {
-      "id": "68d32d77f50d530ce5ec2fba949f211a996eacc0bda9fe569a4fbd23a9f7f17b",
-      "ticker": "LYFT",
+      "id": "2f6131e40acce7721ca018ebc25a5a726c8d864da9b69924d403286f57a87e7f",
+      "ticker": "GOOG",
       "direction": "bearish",
-      "confidence": 0.404,
-      "score": -0.581,
+      "confidence": 0.335,
+      "score": -0.426,
       "sentiment_component": 0.0,
       "event_component": 0.0,
-      "price_component": -0.647,
+      "price_component": -0.451,
       "evidence_ids": [
-        "8989ef560756a90c104eb4211ae70533b9fd2622e94ac025b37dbd583406576a"
+        "13996a49c3070e41e6e65589ce6a319630ed5d3fc8b2d8f5c2cecc10bd6bce83"
       ],
-      "generated_at": "2026-12-12 10:23:03.625488+00:00",
+      "generated_at": "2026-12-15 09:56:54.292529+00:00",
       "horizon_days": 5
     },
     {
-      "id": "65ae793596a2ea0bca44a9ad2ddc11d0231c4863e6a8c6b77db3affa2e99749a",
-      "ticker": "LCID",
+      "id": "e32e5b0f5979bf59380f48363569a02a31985ff429e4a385888885e81102a9f6",
+      "ticker": "ETR",
+      "direction": "bearish",
+      "confidence": 0.499,
+      "score": -0.945,
+      "sentiment_component": 0.0,
+      "event_component": 0.0,
+      "price_component": -1.0,
+      "evidence_ids": [
+        "88b4380eb229adf5eab30316fa3a7dd750283a69248429d57420745b000ab4b4"
+      ],
+      "generated_at": "2026-12-15 09:56:54.582653+00:00",
+      "horizon_days": 5
+    },
+    {
+      "id": "e79af49d951192d374d38ac8ab7f971a2ccac45f97b99dfd708dd039ae9d64c4",
+      "ticker": "SPCX",
       "direction": "bullish",
-      "confidence": 0.263,
-      "score": 0.316,
+      "confidence": 0.434,
+      "score": 0.637,
       "sentiment_component": -0.0,
       "event_component": 0.0,
-      "price_component": 0.352,
+      "price_component": 0.675,
       "evidence_ids": [
-        "430c751813129db7e1735881d1e6e6f6ea86b11bab51f5a13ea52b46e77d84b5"
+        "616773a00cae1f78b43c610e08424433a01380a6d230620873f95ef1876ed0af"
       ],
-      "generated_at": "2026-12-12 10:23:03.859071+00:00",
+      "generated_at": "2026-12-15 09:56:54.812036+00:00",
       "horizon_days": 5
     }
   ],
@@ -631,28 +604,22 @@
     "total_amount": 10000.0,
     "allocations": [
       {
-        "ticker": "META",
-        "amount": 3718.06,
-        "percentage": 37.1806,
-        "rationale": "META: bullish signal, confidence 42%, 5-day horizon"
-      },
-      {
-        "ticker": "NFLX",
-        "amount": 3594.71,
-        "percentage": 35.9471,
-        "rationale": "NFLX: bullish signal, confidence 41%, 5-day horizon"
-      },
-      {
         "ticker": "AVGO",
-        "amount": 2687.23,
-        "percentage": 26.8723,
-        "rationale": "AVGO: bullish signal, confidence 30%, 5-day horizon"
+        "amount": 5153.73,
+        "percentage": 51.5373,
+        "rationale": "AVGO: bullish signal, confidence 35%, 5-day horizon"
+      },
+      {
+        "ticker": "CSCO",
+        "amount": 4846.27,
+        "percentage": 48.4627,
+        "rationale": "CSCO: bullish signal, confidence 33%, 5-day horizon"
       }
     ],
-    "risk_summary": "Moderate allocation: 40% in SPY for diversified exposure, 60% across 3 high-confidence bullish equities.",
+    "risk_summary": "Moderate allocation: 40% in SPY for diversified exposure, 60% across 2 high-confidence bullish equities.",
     "expected_return_range": [
-      -0.2449,
-      0.0917
+      0.0225,
+      0.7138
     ],
     "time_horizon_months": 12,
     "rebalance_trigger": "monthly",
